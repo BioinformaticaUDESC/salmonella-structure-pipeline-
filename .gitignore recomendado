@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+conda-env/
+*.conda
+
+# Large sequencing files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+
+# Large genome/database files
+*.bt2
+*.mmi
+*.dmnd
+*.pin
+*.phr
+*.psq
+*.nin
+*.nhr
+*.nsq
+
+# Molecular dynamics / heavy structural files
+*.xtc
+*.trr
+*.edr
+*.cpt
+*.tpr
+*.gro
+
+# Docking temporary outputs
+*.log
+*.tmp
+*.cache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local results that are too large
+data/raw/
+databases/
+large_files/
